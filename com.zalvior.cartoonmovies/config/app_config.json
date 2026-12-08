@@ -6,7 +6,7 @@
     "application_id": "com.zalvior.cartoonmovies",
     "dummy_base_url": "https://cdrama.lumixa.id/",
     "dummy_api_key": "cda11RhQPc1z2limGFWoxvjwrCSfpJEYOqHsB38AZgTekNVXM9",
-	"dummy_version_code": "1",
+	"dummy_version_code": "0",
 	"base_url": "https://iwscloud.in/Apps_iws/App050_Anime_Cartoon_Movies/",
     "api_key": "cda117ID9F31PcwxbfWMtOjR4ZS8rGszVyBoEmkACThgXNde2J",
     "privacy_policy_url": "https://zalviorstudio.blogspot.com/p/privacy-policy-cartoon-movies.html",
@@ -15,7 +15,7 @@
   "ads": {
     "mainAds": "admob",
     "backupAds": "none",
-    "adStatus": false,
+    "adStatus": true,
     "interstitialInterval": 2,
     "bannerStatus": false,
     "interstitialStatus": true,
