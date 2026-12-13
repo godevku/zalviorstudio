@@ -6,7 +6,7 @@
     "application_id": "com.zalvior.arabicmovies.aflam",
     "dummy_base_url": "https://cdrama.lumixa.id/",
     "dummy_api_key": "cda11RhQPc1z2limGFWoxvjwrCSfpJEYOqHsB38AZgTekNVXM9",
-	"dummy_version_code": "1",
+	"dummy_version_code": "0",
 	"base_url": "https://iwscloud.in/Capps_data/Capp212_Arabic_Movies/",
     "api_key": "cda11kM5xznWQpIDaltJGVyB9UAgfHbuqhC0o4edLXwY8mT7KS",
     "privacy_policy_url": "https://zalviorstudio.blogspot.com/p/privacy-policy-arabic-movies.html",
@@ -15,7 +15,7 @@
   "ads": {
     "mainAds": "admob",
     "backupAds": "none",
-    "adStatus": false,
+    "adStatus": true,
     "interstitialInterval": 2,
     "bannerStatus": false,
     "interstitialStatus": true,
