@@ -1,0 +1,206 @@
+{
+  "categories": [
+    {
+      "category_id": 1,
+      "category_name": "دراما (Drama)",
+      "image_prompt": "A high-budget live-action cinematic wide shot of a serene historic Middle Eastern stone alleyway at golden hour sunset, warm lantern light reflecting off carved mashrabiya balconies, soft atmospheric dust in the air, deep obsidian shadows and warm Arabian gold highlights, 35mm anamorphic film photography, no real celebrities, no copyrighted characters, no text, safe for work."
+    },
+    {
+      "category_id": 2,
+      "category_name": "أكشن (Action)",
+      "image_prompt": "A high-budget live-action cinematic wide shot of a sleek dark sports sedan speeding along a glistening futuristic Middle Eastern metropolitan highway at night, glowing emerald teal and warm golden skyscraper reflections on wet asphalt, dramatic motion blur light trails, 35mm anamorphic action cinema aesthetic, no weapons shown, no violence, no real celebrities, no text, safe for work."
+    },
+    {
+      "category_id": 3,
+      "category_name": "غموض (Mystery)",
+      "image_prompt": "A moody high-budget live-action cinematic wide shot of a quiet Mediterranean stone harbor shrouded in twilight mist, a lone silhouette in a tailored dark overcoat holding a vintage brass lantern near moored wooden boats, deep midnight slate shadows with subtle emerald teal water reflections and warm gold glow, 35mm film noir mystery aesthetic, no weapons, no real celebrities, no text, safe for work."
+    },
+    {
+      "category_id": 4,
+      "category_name": "مغامرات (Adventure)",
+      "image_prompt": "A breathtaking high-budget live-action cinematic wide shot of vast sweeping golden desert sand dunes under a dramatic twilight sky, an ancient sandstone canyon oasis glowing faintly with warm campfire light in the distance, deep indigo horizon and Arabian gold sunset rays, epic 70mm theatrical adventure cinema photography, no real celebrities, no text, safe for work."
+    }
+  ],
+  "movies": [
+    {
+      "video_id": 1,
+      "video_title": "أصداء القاهرة | Echoes of Cairo",
+      "video_url": "https://youtu.be/Otspe_5uwfI",
+      "video_duration": "00:15:06",
+      "video_description": "يعود مهندس معماري شاب إلى حيه القديم في قلب القاهرة لترميم منزل عائلته التاريخي، فيكتشف رسائل منسية تعيد جمع شمل أسرته بعد سنوات من البعد.",
+      "category_name": "دراما (Drama)",
+      "image_prompt": "A warm live-action cinematic medium shot of an original fictional Middle Eastern man in his early 30s wearing a tailored linen jacket standing on a sunlit historic Cairo rooftop terrace overlooking classic minarets and golden sunset skies, soft depth of field, 35mm theatrical drama photography, no real celebrities, no text, safe for work."
+    },
+    {
+      "video_id": 2,
+      "video_title": "مقهى الغروب | Sunset Café",
+      "video_url": "https://youtu.be/w-aamvlT5C4",
+      "video_duration": "00:14:13",
+      "video_description": "في مقهى ساحلي هادئ يطل على البحر، تتقاطع حكايات ثلاثة غرباء في مساء واحد، فتتحول محادثة عابرة إلى نقطة تحول غير متوقعة في حياة كل منهم.",
+      "category_name": "دراما (Drama)",
+      "image_prompt": "An intimate live-action cinematic shot of two original fictional Middle Eastern adults seated across a vintage wooden table at a cozy seaside cafe at dusk, warm glowing brass hanging lamps, steaming Arabic coffee cups, deep twilight sea visible through arched windows, 35mm film grain aesthetic, no real celebrities, no text, safe for work."
+    },
+    {
+      "video_id": 3,
+      "video_title": "رسائل من الإسكندرية | Letters from Alexandria",
+      "video_url": "https://youtu.be/tjQudhs8LNQ",
+      "video_duration": "00:20:30",
+      "video_description": "تعثر كاتبة شابة على صندوق رسائل قديم داخل مكتبة عتيقة بالإسكندرية، فتبدأ رحلة إنسانية دافئة للبحث عن أصحاب هذه الذكريات وإعادة الأمل إليهم.",
+      "category_name": "دراما (Drama)",
+      "image_prompt": "A poetic live-action cinematic medium shot of an original fictional young Arab woman in a modest dark emerald coat walking along a breezy Mediterranean corniche promenade at golden hour holding a bundle of vintage cream-colored envelopes, warm sunset light reflecting off gentle waves, 35mm drama cinema aesthetic, no real celebrities, no text, safe for work."
+    },
+    {
+      "video_id": 4,
+      "video_title": "طريق النخيل | Road of Palms",
+      "video_url": "https://youtu.be/tommThO420M",
+      "video_duration": "00:14:25",
+      "video_description": "ينطلق أب وابنه في رحلة طويلة عبر قرى الواحات لإنقاذ مزرعة العائلة القديمة، وخلال الطريق يتعلمان تجاوز خلافات الماضي وبناء بداية جديدة.",
+      "category_name": "دراما (Drama)",
+      "image_prompt": "A heartfelt live-action cinematic wide shot of an original fictional older Arab father and his adult son walking side by side along a sunlit dusty road lined with towering date palm groves at late afternoon, warm golden rays filtering through palm fronds, 35mm theatrical cinema photography, no real celebrities, no text, safe for work."
+    },
+    {
+      "video_id": 5,
+      "video_title": "الوتر الأخير | The Final String",
+      "video_url": "https://youtu.be/Otspe_5uwfI",
+      "video_duration": "00:15:06",
+      "video_description": "يسعى عازف عود موهوب لإحياء مسرح موسيقي عريق مهدد بالإغلاق، فيجمع أصدقاءه القدامى لتقديم أمسية أخيرة تعيد للمكان بريقه وروحه.",
+      "category_name": "دراما (Drama)",
+      "image_prompt": "An atmospheric live-action cinematic close-medium shot of an original fictional Middle Eastern musician in dark formal attire tuning a handcrafted wooden oud on a dimly lit historic theater stage, single warm golden spotlight piercing soft atmospheric haze, rich obsidian background, 35mm film aesthetic, no real celebrities, no text, safe for work."
+    },
+    {
+      "video_id": 6,
+      "video_title": "مطاردة منتصف الليل | Midnight Pursuit",
+      "video_url": "https://youtu.be/w-aamvlT5C4",
+      "video_duration": "00:14:13",
+      "video_description": "خلال ليلة ممطرة في قلب المدينة، يجد سائق إنقاذ محترف نفسه في سباق مع الزمن لإيصال حقيبة طبية حرجة عبر طرق مزدحمة ومليئة بالعقبات.",
+      "category_name": "أكشن (Action)",
+      "image_prompt": "A dynamic live-action cinematic shot of an original fictional Middle Eastern man in a dark leather jacket standing beside a sleek metallic coupe under neon emerald and warm amber city overpass lights at night, rain glistening on dark pavement, high-budget 35mm anamorphic action cinema style, no weapons shown, no real celebrities, no text, safe for work."
+    },
+    {
+      "video_id": 7,
+      "video_title": "برج الرياح | Tower of Winds",
+      "video_url": "https://youtu.be/tjQudhs8LNQ",
+      "video_duration": "00:20:30",
+      "video_description": "عندما تضرب عاصفة رملية مفاجئة ناطحة سحاب حديثة، يتولى مهندس أمن أنظمة مهمة إخلاء الطوابق العليا وإعادة تشغيل الطاقة قبل انقطاع الاتصال.",
+      "category_name": "أكشن (Action)",
+      "image_prompt": "A dramatic live-action cinematic wide shot of an original fictional athletic Arab engineer wearing a dark tactical windbreaker standing on a high-altitude glass skyscraper skybridge overlooking a modern Gulf city skyline shrouded in swirling golden twilight wind, crisp emerald interior reflections, theatrical action aesthetic, no weapons shown, no real celebrities, no text, safe for work."
+    },
+    {
+      "video_id": 8,
+      "video_title": "سائق الصحراء | Desert Driver",
+      "video_url": "https://youtu.be/tommThO420M",
+      "video_duration": "00:14:25",
+      "video_description": "يخوض سائق سباقات صحراوية معتزل تحديًا أخيرًا عبر المسارات الجبلية الوعرة لمساعدة فريق إغاثة في الوصول إلى قافلة عالقة قبل حلول الليل.",
+      "category_name": "أكشن (Action)",
+      "image_prompt": "An energetic live-action cinematic wide shot of a rugged dark off-road rally SUV kicking up dramatic clouds of golden dust across a winding desert canyon road at sunset, dramatic low-angle camera, warm amber sky and deep shadows, high-budget theatrical action cinema photography, no weapons, no real celebrities, no text, safe for work."
+    },
+    {
+      "video_id": 9,
+      "video_title": "خط الساحل | The Coastal Line",
+      "video_url": "https://youtu.be/Otspe_5uwfI",
+      "video_duration": "00:15:06",
+      "video_description": "يتعاون قبطان سفينة شحن مع فريق خفر السواحل لإنقاذ طاقم قارب تائه وسط أمواج عاتية في سباق متوتر ضد العاصفة البحرية.",
+      "category_name": "أكشن (Action)",
+      "image_prompt": "A dramatic live-action cinematic medium shot of an original fictional Middle Eastern rescue captain in a dark navy waterproof jacket gripping the railing of a modern coastal patrol vessel cutting through dark teal ocean spray at dusk, warm golden searchlight beam slicing through mist, 35mm action movie aesthetic, no weapons, no real celebrities, no text, safe for work."
+    },
+    {
+      "video_id": 10,
+      "video_title": "النداء العاجل | Urgent Call",
+      "video_url": "https://youtu.be/w-aamvlT5C4",
+      "video_duration": "00:14:13",
+      "video_description": "بعد تعطل شبكة الإشارات في محطة قطار رئيسية، يواجه مراقب حركة شجاع سلسلة من القرارات الحاسمة لإيقاف قطار شحن مسرع وحماية المسافرين.",
+      "category_name": "أكشن (Action)",
+      "image_prompt": "A tense live-action cinematic shot of an original fictional Middle Eastern transit specialist wearing a dark jacket running across a moody rain-slicked railway platform at night while a sleek illuminated train blurs past in warm gold and teal light streaks, 35mm thriller action photography, no weapons, no real celebrities, no text, safe for work."
+    },
+    {
+      "video_id": 11,
+      "video_title": "ظل الميناء | Shadow of the Harbor",
+      "video_url": "https://youtu.be/tjQudhs8LNQ",
+      "video_duration": "00:20:30",
+      "video_description": "يحقق صحفي استقصائي في اختفاء لوحة تاريخية نادرة من سفينة رست في الميناء القديم، فيكتشف سلسلة من الألغاز المرتبطة بسجل بحري يعود لعقود.",
+      "category_name": "غموض (Mystery)",
+      "image_prompt": "A moody live-action cinematic medium shot of an original fictional Middle Eastern investigative journalist in a dark charcoal trench coat examining a leather-bound notebook beneath a flickering warm streetlamp along a foggy stone harbor dock at night, deep slate shadows and subtle teal harbor reflections, 35mm mystery cinema aesthetic, no weapons, no real celebrities, no text, safe for work."
+    },
+    {
+      "video_id": 12,
+      "video_title": "مفتاح القصر القديم | Key to the Old Mansion",
+      "video_url": "https://youtu.be/tommThO420M",
+      "video_duration": "00:14:25",
+      "video_description": "عندما ترث باحثة في التراث قصرًا حجريًا قديمًا، تجد مفتاحًا نحاسيًا يقودها إلى غرفة مخفية تكشف أسرارًا عائلية ظلّت طي الكتمان لأجيال.",
+      "category_name": "غموض (Mystery)",
+      "image_prompt": "An atmospheric live-action cinematic shot of an original fictional Middle Eastern female historian holding an ornate antique brass key inside the grand shadowy courtyard of an ancient stone Andalusian-Arabic mansion, moonlight and warm golden lantern rays casting geometric shadows across carved arches, 35mm mystery drama photography, no real celebrities, no text, safe for work."
+    },
+    {
+      "video_id": 13,
+      "video_title": "قطار الليل | The Night Train",
+      "video_url": "https://youtu.be/Otspe_5uwfI",
+      "video_duration": "00:15:06",
+      "video_description": "خلال رحلة قطار ليلية طويلة بين مدينتين، يلاحظ مسافر يقظ تفاصيل متناقضة في حقيبة مفقودة، لتبدأ رحلة بحث مشوقة لكشف الحقيقة قبل المحطة الأخيرة.",
+      "category_name": "غموض (Mystery)",
+      "image_prompt": "A cinematic live-action shot of an original fictional Arab traveler in a dark blazer sitting by the rain-streaked window of a vintage wood-paneled sleeper train compartment at night, warm amber reading lamp illuminating his thoughtful expression against passing emerald city lights outside, 35mm suspense cinema style, no real celebrities, no text, safe for work."
+    },
+    {
+      "video_id": 14,
+      "video_title": "سر الساعة الرملية | Secret of the Hourglass",
+      "video_url": "https://youtu.be/w-aamvlT5C4",
+      "video_duration": "00:14:13",
+      "video_description": "يعثر مرمم تحف نادرة على نقوش خفية داخل ساعة رملية أثرية، فتقوده الرموز الغامضة إلى خريطة قديمة لمكتبة مفقودة وسط أسواق المدينة العتيقة.",
+      "category_name": "غموض (Mystery)",
+      "image_prompt": "A richly detailed live-action cinematic medium shot of an original fictional older Arab antique restorer wearing round spectacles examining an intricately carved brass-and-glass hourglass under a warm desk lamp inside a shadowy old-world workshop filled with ancient books, deep obsidian shadows and golden highlights, 35mm mystery cinema aesthetic, no real celebrities, no text, safe for work."
+    },
+    {
+      "video_id": 15,
+      "video_title": "الملف المفقود | The Missing File",
+      "video_url": "https://youtu.be/tjQudhs8LNQ",
+      "video_duration": "00:20:30",
+      "video_description": "في أرشيف صحيفة عريقة، تكتشف محررة شابة ملفًا غير مكتمل حول قضية قديمة لم تُغلق، فتتبع الخيوط المتبقية لفك لغز حيّر الجميع لسنوات.",
+      "category_name": "غموض (Mystery)",
+      "image_prompt": "A sleek live-action cinematic shot of an original fictional Middle Eastern female editor standing between towering archival bookshelves in a dimly lit historic newspaper library at night, warm golden desk lamps illuminating scattered classic papers and microfilm reels, deep indigo shadows, 35mm investigative mystery aesthetic, no weapons, no real celebrities, no text, safe for work."
+    },
+    {
+      "video_id": 16,
+      "video_title": "رمال الأفق | Sands of the Horizon",
+      "video_url": "https://youtu.be/tommThO420M",
+      "video_duration": "00:14:25",
+      "video_description": "ينطلق فريق من المستكشفين والجيولوجيين في رحلة عبر صحراء شاسعة للبحث عن نبع مياه تاريخي مفقود يمكنه إحياء قرى المنطقة من جديد.",
+      "category_name": "مغامرات (Adventure)",
+      "image_prompt": "An epic live-action cinematic wide shot of two original fictional Middle Eastern explorers wearing modern desert expedition gear and flowing dark scarves standing atop a towering golden sand dune ridge gazing toward distant canyon formations at sunset, dramatic golden rays and deep twilight shadows, 70mm adventure film photography, no weapons, no real celebrities, no text, safe for work."
+    },
+    {
+      "video_id": 17,
+      "video_title": "بوصلة البحر الأحمر | Compass of the Red Sea",
+      "video_url": "https://youtu.be/Otspe_5uwfI",
+      "video_duration": "00:15:06",
+      "video_description": "يقود باحث بحري وطاقمه الصغير بعثة علمية شيقة لاستكشاف شعب مرجانية نادرة وبقايا سفينة تجارية أثرية قبالة سواحل البحر الأحمر.",
+      "category_name": "مغامرات (Adventure)",
+      "image_prompt": "A vibrant live-action cinematic wide shot of a classic wooden Arabian dhow sailboat gliding smoothly across crystal-clear deep emerald-teal Red Sea waters near dramatic coastal rock formations at golden hour, an original fictional Arab navigator holding a brass compass on deck, 35mm theatrical adventure photography, no real celebrities, no text, safe for work."
+    },
+    {
+      "video_id": 18,
+      "video_title": "واحة النجوم | Oasis of Stars",
+      "video_url": "https://youtu.be/w-aamvlT5C4",
+      "video_duration": "00:14:13",
+      "video_description": "تسافر عالمة فلك شابة مع مرشد صحراوي مخضرم إلى أعماق الصحراء للوصول إلى مرصد حجري قديم وتوثيق ظاهرة فلكية لا تحدث إلا مرة كل قرن.",
+      "category_name": "مغامرات (Adventure)",
+      "image_prompt": "A breathtaking live-action cinematic wide shot of an original fictional Arab astronomer setting up a sleek brass telescope beside a glowing warm tent near a serene palm-ringed desert oasis beneath a crystal-clear midnight obsidian sky filled with brilliant stars and a faint teal nebula glow, theatrical adventure film aesthetic, no real celebrities, no text, safe for work."
+    },
+    {
+      "video_id": 19,
+      "video_title": "رحلة عبر الأطلس | Journey Across the Atlas",
+      "video_url": "https://youtu.be/tjQudhs8LNQ",
+      "video_duration": "00:20:30",
+      "video_description": "ينطلق مصور وثائقي في مغامرة مشوقة عبر قمم وممرات جبال الأطلس الشاهقة لتوثيق طرق القوافل القديمة والتعرف على حكايات سكان القرى الجبلية.",
+      "category_name": "مغامرات (Adventure)",
+      "image_prompt": "A majestic live-action cinematic wide shot of an original fictional Middle Eastern documentary photographer carrying a vintage camera backpack standing on a rocky cliff overlook in the towering Atlas Mountains at golden sunrise, ancient terracotta hillside villages nestled in a misty valley below, 70mm adventure cinema photography, no real celebrities, no text, safe for work."
+    },
+    {
+      "video_id": 20,
+      "video_title": "أسطورة القلعة الحجرية | Legend of the Stone Citadel",
+      "video_url": "https://youtu.be/tommThO420M",
+      "video_duration": "00:14:25",
+      "video_description": "يكتشف شقيقان شغوفان بالتاريخ مسارًا جبليًا قديمًا يقود إلى قلعة حجرية منسية، فيخوضان مغامرة مليئة بالتحديات الطبيعية لفك رموز نقوشها الأثرية.",
+      "category_name": "مغامرات (Adventure)",
+      "image_prompt": "A grand live-action cinematic wide shot of two original fictional young-adult Arab explorers crossing an ancient weathered stone bridge leading toward a monumental sunlit desert cliffside citadel carved into warm sandstone mountains, golden afternoon rays and dramatic drifting clouds, high-budget adventure cinema aesthetic, no weapons, no real celebrities, no text, safe for work."
+    }
+  ]
+}
