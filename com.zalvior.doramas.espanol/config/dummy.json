@@ -1,0 +1,206 @@
+{
+  "categories": [
+    {
+      "category_id": 1,
+      "category_name": "Promesa bajo la Lluvia",
+      "image_prompt": "A high-budget live-action cinematic wide shot of a rain-slicked modern East Asian metropolitan avenue at twilight, glowing warm golden streetlamps and sleek glass towers reflecting on wet dark asphalt, subtle emerald-teal midnight shadows and soft drifting mist, romantic urban Asian drama poster aesthetic, 35mm anamorphic photography, no real celebrities, no copyrighted characters, no text, safe for work."
+    },
+    {
+      "category_id": 2,
+      "category_name": "Crónicas del Pabellón de Jade",
+      "image_prompt": "A high-budget live-action cinematic wide shot of a grand ancient Chinese imperial courtyard pavilion at dusk surrounded by a tranquil lotus pond, dozens of warm glowing golden-amber paper lanterns illuminating carved wooden eaves under a deep midnight blue sky, soft atmospheric haze and floating embers, epic historical Asian drama cinematography, 35mm film aesthetic, no weapons, no real celebrities, no copyrighted characters, no text, safe for work."
+    },
+    {
+      "category_id": 3,
+      "category_name": "Ecos de un Verano Eterno",
+      "image_prompt": "A luminous high-budget live-action cinematic wide shot of a peaceful sunlit East Asian coastal boardwalk lined with blooming pale blossom trees overlooking a sparkling twilight bay, warm golden sunset rays streaming across vintage wooden benches and gentle ocean waves, nostalgic youth romance Asian drama cinematography, 35mm film grain aesthetic, no real celebrities, no copyrighted characters, no text, safe for work."
+    },
+    {
+      "category_id": 4,
+      "category_name": "El Secreto de la Luna Plateada",
+      "image_prompt": "A breathtaking high-budget live-action cinematic wide shot of a secluded ancient stone pavilion perched atop misty emerald mountain peaks above a sea of clouds beneath a giant luminous silver-gold full moon, warm floating sky lanterns drifting across a deep obsidian-indigo night sky, theatrical oriental fantasy drama aesthetic, 70mm film photography, no weapons, no real celebrities, no copyrighted characters, no text, safe for work."
+    }
+  ],
+  "movies": [
+    {
+      "video_id": 1,
+      "video_title": "Promesa bajo la Lluvia - Episodio 01",
+      "video_url": "https://youtu.be/6BQ2bHkPD68",
+      "video_duration": "00:45:26",
+      "video_description": "Durante una tormenta inesperada en el centro de la ciudad, una joven arquitecta y un reservado director creativo comparten un paraguas sin imaginar que sus carreras pronto se cruzarán en el mismo proyecto.",
+      "category_name": "Promesa bajo la Lluvia",
+      "image_prompt": "A romantic live-action cinematic medium shot of two original fictional East Asian young adults—a handsome man in a tailored charcoal trench coat holding a clear umbrella and an expressive woman in a cream wool coat—standing on a glistening rain-soaked city street at night, warm golden storefront bokeh behind them, cool midnight teal shadows, 35mm Asian drama photography, no real celebrities, no text, safe for work."
+    },
+    {
+      "video_id": 2,
+      "video_title": "Promesa bajo la Lluvia - Episodio 02",
+      "video_url": "https://youtu.be/GdyEsXgHBOE",
+      "video_duration": "00:44:34",
+      "video_description": "El primer día de trabajo conjunto comienza con diferencias profesionales y silencios incómodos, pero un antiguo boceto olvidado revela una conexión inesperada entre ambos.",
+      "category_name": "Promesa bajo la Lluvia",
+      "image_prompt": "A sleek live-action cinematic shot of an original fictional East Asian woman and a charismatic East Asian man in smart modern business attire reviewing architectural blueprints across a glowing glass desk inside a dimly lit high-rise studio at dusk, city lights sparkling outside panoramic windows, warm golden desk lamp glow, 35mm drama aesthetic, no real celebrities, no text, safe for work."
+    },
+    {
+      "video_id": 3,
+      "video_title": "Promesa bajo la Lluvia - Episodio 03",
+      "video_url": "https://youtu.be/CT0DdygGjKo",
+      "video_duration": "00:27:39",
+      "video_description": "Una velada tranquila en una cafetería nocturna derrumba las barreras del orgullo y da paso a confesiones sinceras sobre los sueños que ambos dejaron atrás.",
+      "category_name": "Promesa bajo la Lluvia",
+      "image_prompt": "An intimate live-action cinematic medium shot of an original fictional East Asian couple seated across a warm wooden table inside a cozy rain-streaked window cafe at night, steaming ceramic mugs, soft amber pendant lights reflecting in dark window glass, shallow depth of field, high-budget Asian romance drama style, no real celebrities, no text, safe for work."
+    },
+    {
+      "video_id": 4,
+      "video_title": "Promesa bajo la Lluvia - Episodio 04",
+      "video_url": "https://youtu.be/fgpWUVhde5U",
+      "video_duration": "00:46:51",
+      "video_description": "Cuando una oferta laboral en el extranjero amenaza con separarlos antes de presentar el proyecto final, ambos deben decidir si priorizan su ambición o sus sentimientos.",
+      "category_name": "Promesa bajo la Lluvia",
+      "image_prompt": "A dramatic live-action cinematic wide shot of an original fictional East Asian man in a dark overcoat standing thoughtfully on an illuminated modern pedestrian bridge overlooking a misty city river at night while an original fictional East Asian woman walks toward him from afar, glowing golden streetlights and deep teal reflections, 35mm film aesthetic, no real celebrities, no text, safe for work."
+    },
+    {
+      "video_id": 5,
+      "video_title": "Promesa bajo la Lluvia - Episodio 05",
+      "video_url": "https://youtu.be/6BQ2bHkPD68",
+      "video_duration": "00:45:26",
+      "video_description": "La noche de la inauguración vuelve a llover sobre la avenida principal, sellando la promesa que comenzó como un encuentro casual y transformó por completo sus destinos.",
+      "category_name": "Promesa bajo la Lluvia",
+      "image_prompt": "A heartwarming live-action cinematic shot of an original fictional East Asian couple smiling warmly at each other under glowing golden rooftop terrace lights as gentle night rain sparkles in the air against a blurred metropolis skyline, rich golden bokeh and deep obsidian shadows, theatrical romance drama cinematography, no real celebrities, no text, safe for work."
+    },
+    {
+      "video_id": 6,
+      "video_title": "Crónicas del Pabellón de Jade - Episodio 01",
+      "video_url": "https://youtu.be/GdyEsXgHBOE",
+      "video_duration": "00:44:34",
+      "video_description": "En la capital imperial, una astuta calígrafa ingresa al Pabellón de Jade para investigar el misterioso pasado de su familia, atrayendo la atención de un joven erudito de la corte.",
+      "category_name": "Crónicas del Pabellón de Jade",
+      "image_prompt": "A richly detailed live-action cinematic medium shot of an original fictional East Asian woman wearing elegant embroidered silk period robes holding a traditional calligraphy scroll inside a lantern-lit ancient wooden library courtyard at twilight, warm golden lighting and deep teal evening shadows, high-budget historical Chinese drama aesthetic, no weapons, no real celebrities, no text, safe for work."
+    },
+    {
+      "video_id": 7,
+      "video_title": "Crónicas del Pabellón de Jade - Episodio 02",
+      "video_url": "https://youtu.be/CT0DdygGjKo",
+      "video_duration": "00:27:39",
+      "video_description": "Un sello de jade extraviado desata tensiones entre las casas nobles; la protagonista y el erudito forman una alianza secreta para descifrar un manuscrito oculto.",
+      "category_name": "Crónicas del Pabellón de Jade",
+      "image_prompt": "An atmospheric live-action cinematic shot of an original fictional East Asian nobleman in dark indigo embroidered traditional robes examining an ornate carved green jade pendant beside an original fictional East Asian noblewoman by candlelight inside a grand historic wooden hall, warm golden glow and rich shadows, 35mm period drama photography, no weapons, no real celebrities, no text, safe for work."
+    },
+    {
+      "video_id": 8,
+      "video_title": "Crónicas del Pabellón de Jade - Episodio 03",
+      "video_url": "https://youtu.be/fgpWUVhde5U",
+      "video_duration": "00:46:51",
+      "video_description": "Durante el festival de los faroles en el lago real, un encuentro inesperado revela que ambos comparten una promesa olvidada desde la infancia.",
+      "category_name": "Crónicas del Pabellón de Jade",
+      "image_prompt": "A poetic live-action cinematic wide shot of an original fictional East Asian couple in graceful flowing traditional silk robes standing together on an arched stone bridge over a calm palace lake filled with hundreds of floating warm golden lotus lanterns at night, deep midnight sky, theatrical historical Asian drama cinematography, no weapons, no real celebrities, no text, safe for work."
+    },
+    {
+      "video_id": 9,
+      "video_title": "Crónicas del Pabellón de Jade - Episodio 04",
+      "video_url": "https://youtu.be/6BQ2bHkPD68",
+      "video_duration": "00:45:26",
+      "video_description": "Las intrigas palaciegas se intensifican cuando un rival intenta ocultar la verdad sobre el antiguo ministro, poniendo a prueba la lealtad y el ingenio de los protagonistas.",
+      "category_name": "Crónicas del Pabellón de Jade",
+      "image_prompt": "A tense live-action cinematic medium shot of an original fictional East Asian scholar in stately dark navy-and-gold period attire standing along a shadowy carved stone palace corridor bathed in dramatic beams of moonlight and flickering warm wall lanterns, drifting night mist, high-budget historical drama aesthetic, no weapons, no real celebrities, no text, safe for work."
+    },
+    {
+      "video_id": 10,
+      "video_title": "Crónicas del Pabellón de Jade - Episodio 05",
+      "video_url": "https://youtu.be/GdyEsXgHBOE",
+      "video_duration": "00:44:34",
+      "video_description": "Al amanecer en la corte, la verdad sale finalmente a la luz, devolviendo el honor al Pabellón de Jade y abriendo un nuevo capítulo para quienes eligieron confiar con el corazón.",
+      "category_name": "Crónicas del Pabellón de Jade",
+      "image_prompt": "A majestic live-action cinematic wide shot of an original fictional East Asian couple in refined imperial silk robes standing side by side on a grand palace terrace overlooking misty golden sunrise mountains and sweeping tiled rooftops, warm golden morning rays, epic Asian historical romance cinema photography, no weapons, no real celebrities, no text, safe for work."
+    },
+    {
+      "video_id": 11,
+      "video_title": "Ecos de un Verano Eterno - Episodio 01",
+      "video_url": "https://youtu.be/CT0DdygGjKo",
+      "video_duration": "00:27:39",
+      "video_description": "Al regresar a su ciudad costera natal después de siete años, una fotógrafa se reencuentra con su antiguo compañero de universidad frente a la librería donde todo comenzó.",
+      "category_name": "Ecos de un Verano Eterno",
+      "image_prompt": "A warm live-action cinematic medium shot of an original fictional East Asian young woman carrying a vintage film camera pausing outside a charming sunlit coastal bookshop as an original fictional handsome East Asian man in a casual linen shirt looks up in gentle surprise, warm golden afternoon light, nostalgic Asian drama cinematography, no real celebrities, no text, safe for work."
+    },
+    {
+      "video_id": 12,
+      "video_title": "Ecos de un Verano Eterno - Episodio 02",
+      "video_url": "https://youtu.be/fgpWUVhde5U",
+      "video_duration": "00:46:51",
+      "video_description": "Un viejo cuaderno de música y unas fotografías reveladas despiertan recuerdos del último verano universitario y de la carta que nunca llegó a su destino.",
+      "category_name": "Ecos de un Verano Eterno",
+      "image_prompt": "A nostalgic live-action cinematic shot of an original fictional East Asian couple sitting side by side on sunlit stone steps overlooking a sparkling turquoise sea, looking through vintage printed photographs and a worn leather notebook, drifting blossom petals in warm golden hour breeze, 35mm film aesthetic, no real celebrities, no text, safe for work."
+    },
+    {
+      "video_id": 13,
+      "video_title": "Ecos de un Verano Eterno - Episodio 03",
+      "video_url": "https://youtu.be/6BQ2bHkPD68",
+      "video_duration": "00:45:26",
+      "video_description": "Mientras preparan una exposición fotográfica comunitaria en el antiguo faro, los viejos malentendidos se disuelven entre risas, recuerdos y silencios llenos de complicidad.",
+      "category_name": "Ecos de un Verano Eterno",
+      "image_prompt": "A serene live-action cinematic wide shot of an original fictional East Asian man and woman walking along a quiet coastal cliff trail leading toward a classic white stone lighthouse at golden sunset, warm amber clouds reflecting on calm deep teal ocean waters, poetic youth drama cinematography, no real celebrities, no text, safe for work."
+    },
+    {
+      "video_id": 14,
+      "video_title": "Ecos de un Verano Eterno - Episodio 04",
+      "video_url": "https://youtu.be/GdyEsXgHBOE",
+      "video_duration": "00:44:34",
+      "video_description": "Un cambio inesperado en la agenda de la galería obliga a tomar una decisión rápida, revelando cuánto han crecido ambos desde los días de su juventud.",
+      "category_name": "Ecos de un Verano Eterno",
+      "image_prompt": "An atmospheric live-action cinematic shot of an original fictional East Asian woman and man standing inside a softly lit minimalist seaside art gallery at dusk surrounded by framed black-and-white coastal photographs, warm recessed gallery spotlights and deep twilight blue sky through tall windows, 35mm drama photography, no real celebrities, no text, safe for work."
+    },
+    {
+      "video_id": 15,
+      "video_title": "Ecos de un Verano Eterno - Episodio 05",
+      "video_url": "https://youtu.be/CT0DdygGjKo",
+      "video_duration": "00:27:39",
+      "video_description": "Bajo el cielo estrellado del paseo marítimo, los protagonistas dejan atrás las dudas del pasado y eligen comenzar una nueva etapa juntos.",
+      "category_name": "Ecos de un Verano Eterno",
+      "image_prompt": "A romantic live-action cinematic medium-wide shot of an original fictional East Asian couple standing near a wooden seaside pier railing at twilight with warm golden string lights glowing overhead and shimmering city lights across the dark bay, rich teal-and-gold color grading, theatrical Asian romance drama aesthetic, no real celebrities, no text, safe for work."
+    },
+    {
+      "video_id": 16,
+      "video_title": "El Secreto de la Luna Plateada - Episodio 01",
+      "video_url": "https://youtu.be/fgpWUVhde5U",
+      "video_duration": "00:46:51",
+      "video_description": "En un valle rodeado de niebla perpetua, una joven guardiana de estrellas descubre un antiguo talismán luminoso que despierta una leyenda dormida durante siglos.",
+      "category_name": "El Secreto de la Luna Plateada",
+      "image_prompt": "An ethereal live-action cinematic medium shot of an original fictional East Asian woman in flowing silver-and-teal silk fantasy robes holding a softly glowing golden celestial lantern inside a misty ancient mountain bamboo forest under luminous moonlight, drifting golden fireflies, high-budget oriental fantasy drama aesthetic, no weapons, no real celebrities, no text, safe for work."
+    },
+    {
+      "video_id": 17,
+      "video_title": "El Secreto de la Luna Plateada - Episodio 02",
+      "video_url": "https://youtu.be/6BQ2bHkPD68",
+      "video_duration": "00:45:26",
+      "video_description": "Un viajero enigmático llega al santuario buscando respuestas sobre un eclipse olvidado, y su encuentro con la guardiana altera el equilibrio del reino celestial.",
+      "category_name": "El Secreto de la Luna Plateada",
+      "image_prompt": "A dramatic live-action cinematic shot of an original fictional East Asian man in majestic dark obsidian-and-gold embroidered flowing robes standing opposite an original fictional East Asian woman in luminous pale silk robes upon a misty stone mountain bridge surrounded by glowing floating golden stardust, theatrical xianxia fantasy drama photography, no weapons, no real celebrities, no text, safe for work."
+    },
+    {
+      "video_id": 18,
+      "video_title": "El Secreto de la Luna Plateada - Episodio 03",
+      "video_url": "https://youtu.be/GdyEsXgHBOE",
+      "video_duration": "00:44:34",
+      "video_description": "Para descifrar la inscripción de la luna plateada, ambos emprenden una travesía a través de las montañas flotantes, donde cada prueba fortalece su vínculo.",
+      "category_name": "El Secreto de la Luna Plateada",
+      "image_prompt": "A sweeping live-action cinematic wide shot of two original fictional East Asian travelers in elegant flowing period fantasy cloaks ascending a winding lantern-lit stone stairway carved along towering misty emerald mountain cliffs above a glowing sea of clouds at dusk, warm golden horizon light, epic fantasy drama aesthetic, no weapons, no real celebrities, no text, safe for work."
+    },
+    {
+      "video_id": 19,
+      "video_title": "El Secreto de la Luna Plateada - Episodio 04",
+      "video_url": "https://youtu.be/CT0DdygGjKo",
+      "video_duration": "00:27:39",
+      "video_description": "Un antiguo recuerdo emerge en el espejo de agua del templo, revelando el verdadero sacrificio que unió sus destinos desde otra era.",
+      "category_name": "El Secreto de la Luna Plateada",
+      "image_prompt": "A poetic live-action cinematic shot of an original fictional East Asian couple standing beside a crystal-clear moonlit sacred pool inside an ancient open-air stone pavilion, luminous silver-gold moon reflection shimmering on the water surrounded by floating mist and glowing golden petals, high-budget oriental fantasy cinema photography, no weapons, no real celebrities, no text, safe for work."
+    },
+    {
+      "video_id": 20,
+      "video_title": "El Secreto de la Luna Plateada - Episodio 05",
+      "video_url": "https://youtu.be/fgpWUVhde5U",
+      "video_duration": "00:46:51",
+      "video_description": "Cuando la luna alcanza su punto más brillante, la profecía se cumple con paz y renovación, sellando una historia de amor capaz de trascender el tiempo.",
+      "category_name": "El Secreto de la Luna Plateada",
+      "image_prompt": "A breathtaking live-action cinematic wide shot of an original fictional East Asian couple in graceful dark navy and luminous gold silk fantasy robes standing together atop a serene mountain pavilion balcony gazing out over thousands of glowing golden sky lanterns rising beneath a radiant full moon, rich midnight indigo and warm gold tones, theatrical Asian fantasy drama finale aesthetic, no weapons, no real celebrities, no text, safe for work."
+    }
+  ]
+}
