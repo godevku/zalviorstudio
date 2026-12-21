@@ -1,8 +1,8 @@
 {
   "apps": {
-    "status": true,
+    "status": false,
     "featured_categories": "",
-    "redirect_url": "",
+    "redirect_url": "https://play.google.com/store/apps/details?id=com.zalvior.cartoonmovies",
     "application_id": "com.zalvior.cartoonmovies",
     "dummy_base_url": "https://cdrama.lumixa.id/",
     "dummy_api_key": "cda11RhQPc1z2limGFWoxvjwrCSfpJEYOqHsB38AZgTekNVXM9",
