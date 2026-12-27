@@ -20,7 +20,7 @@
     "bannerStatus": false,
     "interstitialStatus": true,
     "nativeStatus": false,
-    "rewardedStatus": false,
+    "rewardedStatus": true,
     "appOpenStatus": true,
     "mainAdmobAppId": "ca-app-pub-4631404232937485~7010340751",
     "mainAdManagerAppId": "0",
