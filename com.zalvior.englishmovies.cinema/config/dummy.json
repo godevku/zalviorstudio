@@ -1,0 +1,206 @@
+{
+  "categories": [
+    {
+      "category_id": 1,
+      "category_name": "Action",
+      "image_prompt": "A high-energy wide dynamic tracking shot of a single original fictional rugged male action lead in his early 30s wearing a weathered charcoal canvas jacket, sprinting diagonally across a cracked desert highway canyon with swirling dust clouds behind him under harsh blazing midday sun. Dominant color palette of burnt orange, desert ochre, and asphalt charcoal, crisp 35mm anamorphic action cinema photography, no guns, no blood, no real celebrities, no copyrighted characters, no text, safe for work."
+    },
+    {
+      "category_id": 2,
+      "category_name": "Horror",
+      "image_prompt": "An eerie symmetrical low-angle wide shot inside the grand foyer of a decaying Gothic Victorian mansion during a thunderstorm. At the base of a sweeping dusty wooden staircase stands the lone silhouette of an original fictional woman in a pale vintage lace gown holding a single glowing brass candlestick while dramatic blue-white lightning flashes through tall arched windows behind her. Deep nocturnal purple-indigo, stark silver-gray, and pale bone-white palette, classic gothic horror cinema aesthetic, no gore, no blood, no real celebrities, no copyrighted characters, no text, safe for work."
+    },
+    {
+      "category_id": 3,
+      "category_name": "Romance",
+      "image_prompt": "A warm, dreamy golden-hour backlit medium shot of an original fictional couple in timeless smart-casual attire smiling softly while slow dancing close together on a breezy elevated terracotta rooftop terrace overlooking classic European mansard rooftops and distant hills. Radiant rose-gold sunset rays casting gentle lens flare and glowing silhouettes against a soft pastel lavender sky, blush pink, honey gold, and warm peach palette, romantic feature-film cinematography, no real celebrities, no copyrighted characters, no text, safe for work."
+    },
+    {
+      "category_id": 4,
+      "category_name": "Science Fiction",
+      "image_prompt": "A sleek, crisp futuristic sci-fi wide shot of a single original fictional female astronaut in an immaculate titanium-white and silver spacesuit with a clear sunlit helmet visor standing on a smooth crystalline pale-blue alien ridge overlooking a dramatic horizon dominated by two giant ringed moons in a deep pitch-black starfield. Sharp cold cosmic daylight, electric cyan blue, clean titanium white, and obsidian black color palette, theatrical hard sci-fi cinema photography, no weapons, no real celebrities, no copyrighted characters, no text, safe for work."
+    }
+  ],
+  "movies": [
+    {
+      "video_id": 1,
+      "video_title": "Suddenly (1954)",
+      "video_url": "https://youtu.be/IiCbaTkdEGM",
+      "video_duration": "01:16:44",
+      "video_description": "In the quiet town of Suddenly, a tense crime drama unfolds when three dangerous strangers trap a family inside their hilltop home overlooking the local railway station. Starring Frank Sinatra, Sterling Hayden, and James Gleason, directed by Lewis Allen.",
+      "category_name": "Action",
+      "image_prompt": "A stark sunlit live-action cinematic wide shot looking down from the shaded timber porch of a 1950s hilltop California house toward dusty small-town railway tracks under harsh midday sun, an original fictional watchful man in a dark suit jacket and open collar checking a silver wristwatch beside a wooden railing, dusty sage, faded cream, and burnt amber palette, 35mm classic thriller photography, no weapons shown, no real celebrities, no text, safe for work."
+    },
+    {
+      "video_id": 2,
+      "video_title": "Kansas City Confidential (1952)",
+      "video_url": "https://youtu.be/oSgrXAes_MI",
+      "video_duration": "01:39:09",
+      "video_description": "Colorized classic crime thriller starring John Payne, Coleen Gray, and Lee Van Cleef. After being framed for a major armored car robbery, an ex-GI follows a trail of masked conspirators into Mexico to uncover the truth and clear his name.",
+      "category_name": "Action",
+      "image_prompt": "A crisp late-afternoon live-action cinematic tracking shot along a breezy sunlit Mexican coastal boardwalk lined with white stucco arches and crisp palm shadows, an original fictional rugged man in a rolled-sleeve work shirt walking briskly past striped seaside cafe umbrellas while looking alertly ahead, bright turquoise, warm coral, and sunlit sandstone palette, 35mm vintage action-thriller style, no weapons shown, no real celebrities, no text, safe for work."
+    },
+    {
+      "video_id": 3,
+      "video_title": "Angel and the Badman (1947)",
+      "video_url": "https://youtu.be/EMqvUjAthqc",
+      "video_duration": "01:39:40",
+      "video_description": "A wounded frontier drifter collapses near a peaceful Quaker homestead and is nursed back to health by a kind family and their daughter Penelope. As his troubled past catches up, he must choose between old rivalries and a quiet new life.",
+      "category_name": "Action",
+      "image_prompt": "A sweeping live-action cinematic wide shot of vast American Southwest red-rock desert plains at sunrise, an original fictional lone rider in a dusty canvas coat and wide-brim hat seated atop a calm chestnut horse beside a weathered timber ranch gate, glowing peach, dusty crimson, and soft violet dawn sky, epic 70mm classic western action photography, no weapons shown, no real celebrities, no text, safe for work."
+    },
+    {
+      "video_id": 4,
+      "video_title": "Captain Kidd (1945)",
+      "video_url": "https://youtu.be/6Q5j56oDL8s",
+      "video_duration": "01:27:32",
+      "video_description": "A swashbuckling high-seas adventure starring Charles Laughton, Randolph Scott, and John Carradine. The cunning pirate Captain William Kidd navigates royal intrigue, hidden treasure, and treacherous double-crosses on the open ocean.",
+      "category_name": "Action",
+      "image_prompt": "A dynamic maritime live-action cinematic wide shot from the weathered oak quarterdeck of a grand 17th-century wooden sailing galleon surging through rolling twilight ocean swells, an original fictional bearded sea captain in a dark navy wool coat and tricorn hat peering across the horizon through a brass spyglass as dramatic golden clouds break over deep sea-teal waves, 70mm classic pirate adventure photography, no weapons shown, no real celebrities, no text, safe for work."
+    },
+    {
+      "video_id": 5,
+      "video_title": "The Most Dangerous Game (1932)",
+      "video_url": "https://youtu.be/N8_tUB_M0FE",
+      "video_duration": "01:02:38",
+      "video_description": "A tense pre-code survival adventure starring Joel McCrea, Fay Wray, and Leslie Banks. Shipwrecked on a remote island, hunter Robert Rainsford discovers his eccentric host Count Zaroff has far more perilous plans for his stranded guests.",
+      "category_name": "Action",
+      "image_prompt": "An atmospheric live-action cinematic wide shot deep inside a dense misty tropical rainforest at eerie blue-green dawn, an original fictional athletic shipwreck survivor in a damp white linen shirt pausing beneath towering moss-covered stone archway ruins draped in thick hanging vines and drifting ground fog, deep jungle emerald, cool slate mist, and charcoal shadow palette, 35mm classic survival adventure aesthetic, no weapons shown, no real celebrities, no text, safe for work."
+    },
+    {
+      "video_id": 6,
+      "video_title": "House on Haunted Hill (1959)",
+      "video_url": "https://youtu.be/Jsnw-RNGKFY",
+      "video_duration": "01:14:42",
+      "video_description": "William Castle's classic haunted-house thriller starring Vincent Price. An eccentric millionaire invites five guests to stay overnight inside a foreboding rented mansion, offering ten thousand dollars to anyone who makes it until morning.",
+      "category_name": "Horror",
+      "image_prompt": "A brooding twilight live-action wide shot looking up an ornate steep iron driveway toward a towering modernist-gothic concrete hillside mansion surrounded by twisted bare cypress trees under bruised storm clouds, warm flickering amber light glowing behind narrow geometric upstairs windows, slate gray, deep plum, and dull gold palette, vintage 1950s suspense cinema photography, no gore, no real celebrities, no text, safe for work."
+    },
+    {
+      "video_id": 7,
+      "video_title": "Carnival of Souls (1962)",
+      "video_url": "https://youtu.be/vNYg4YWkp0k",
+      "video_duration": "01:17:43",
+      "video_description": "An atmospheric psychological horror classic directed by Herk Harvey and starring Candace Hilligoss. After surviving a mysterious car accident, a young church organist moves to Utah only to be haunted by unsettling visions tied to a deserted lakeside pavilion.",
+      "category_name": "Horror",
+      "image_prompt": "A haunting minimalist overcast live-action wide shot of a weathered abandoned wooden lakeside dance pavilion rising from glassy pale-gray salt-lake water beneath flat white fog, a solitary original fictional woman in a modest 1960s dark coat standing still along the empty wooden boardwalk facing the eerie arches, desaturated silver, pewter gray, and muted ink-black palette, classic psychological horror film photography, no gore, no real celebrities, no text, safe for work."
+    },
+    {
+      "video_id": 8,
+      "video_title": "The Bat (1959)",
+      "video_url": "https://youtu.be/td3OM8jbBJQ",
+      "video_duration": "01:20:04",
+      "video_description": "Starring Vincent Price and Agnes Moorehead, this classic horror-mystery unfolds inside a secluded country estate called The Oaks, where guests trapped by fear and rumors of hidden fortune must unmask a shadowy intruder known as The Bat.",
+      "category_name": "Horror",
+      "image_prompt": "A chiaroscuro indoor live-action medium shot inside a shadowy wood-paneled 1950s library study at night, an original fictional sharp-eyed older woman in a crisp dark wool cardigan standing beside a carved oak fireplace mantel holding a small brass reading lamp as long dramatic window shadows sweep across dusty bookshelves, deep emerald black, dark walnut, and pale warm amber palette, classic mystery-horror cinema aesthetic, no gore, no weapons, no real celebrities, no text, safe for work."
+    },
+    {
+      "video_id": 9,
+      "video_title": "White Zombie (1932)",
+      "video_url": "https://youtu.be/NV3B2z0HkKA",
+      "video_duration": "01:07:12",
+      "video_description": "A pioneering early-1930s gothic horror classic starring Bela Lugosi and Madge Bellamy. When a desperate suitor seeks help from a sinister master of dark rituals in Haiti, a young bride falls under an eerie spell and her fiance must fight to save her.",
+      "category_name": "Horror",
+      "image_prompt": "An atmospheric nocturnal live-action wide shot along a cliffside stone sugar mill terrace overlooking misty moonlit tropical peaks and drifting white valley fog, the lone poised figure of an original fictional young woman in a flowing white 1930s silk gown standing beside tall arched stone columns under stark silver-blue moonlight, obsidian black, cool moonlit silver, and mist-white palette, classic gothic cinema photography, no gore, no real celebrities, no text, safe for work."
+    },
+    {
+      "video_id": 10,
+      "video_title": "The Terror (1963)",
+      "video_url": "https://youtu.be/M48y0LipHL4",
+      "video_duration": "01:19:21",
+      "video_description": "Directed by Roger Corman and featuring Boris Karloff and Jack Nicholson, this gothic horror tale follows a young officer in Napoleon's army who pursues an enigmatic woman across a windswept shore to the shadowed castle of an aging baron.",
+      "category_name": "Horror",
+      "image_prompt": "A dramatic windswept live-action wide shot of a rugged rocky Baltic coastline at overcast stormy dusk, an original fictional man in a weathered 19th-century dark wool military overcoat standing on wet black sand gazing up toward a looming stone castle shrouded in swirling sea mist above white crashing waves, moody steel-blue, slate charcoal, and muted olive palette, classic gothic horror film aesthetic, no gore, no weapons, no real celebrities, no text, safe for work."
+    },
+    {
+      "video_id": 11,
+      "video_title": "Charade (1963)",
+      "video_url": "https://youtu.be/VhGNhwOtbVs",
+      "video_duration": "01:53:06",
+      "video_description": "Stanley Donen's sparkling Parisian romantic suspense classic starring Cary Grant, Audrey Hepburn, and Walter Matthau. A young widow pursued by dangerous men searching for a stolen fortune turns to a charming stranger whose identity keeps changing.",
+      "category_name": "Romance",
+      "image_prompt": "A stylish autumn-daylight live-action medium shot along the historic stone embankment of the Seine in Paris lined with golden fallen leaves and classic green bookstalls, an original fictional chic couple in a tailored crimson wool coat and camel trench coat pausing beside a stone parapet in lively conversation, rich autumn gold, crimson, and soft French-blue sky palette, 35mm romantic suspense photography, no real celebrities, no text, safe for work."
+    },
+    {
+      "video_id": 12,
+      "video_title": "Royal Wedding (1951)",
+      "video_url": "https://youtu.be/u8nRmYj3GTQ",
+      "video_duration": "01:32:56",
+      "video_description": "A charming musical romance starring Fred Astaire, Jane Powell, and Peter Lawford. A celebrated brother-and-sister dance act travels to London for a theater engagement during the royal wedding season, where unexpected love reshapes their plans.",
+      "category_name": "Romance",
+      "image_prompt": "A luminous high-key live-action medium-wide shot inside a grand gilded 1950s London ballroom bathed in warm sparkling chandelier light, an original fictional smiling couple in crisp classic evening tuxedo and flowing champagne-satin gown mid-twirl across a polished parquet floor, regal ivory, champagne gold, and soft burgundy curtain palette, joyous classic musical romance cinematography, no real celebrities, no text, safe for work."
+    },
+    {
+      "video_id": 13,
+      "video_title": "Love Affair (1939)",
+      "video_url": "https://youtu.be/KusRlVtB04I",
+      "video_duration": "01:27:50",
+      "video_description": "Directed by Leo McCarey and starring Irene Dunne and Charles Boyer, this timeless romance follows a French painter and an American singer who fall in love during a transatlantic voyage and promise to reunite six months later if fate permits.",
+      "category_name": "Romance",
+      "image_prompt": "A sweeping golden-hour live-action cinematic shot aboard the polished wooden deck of a 1930s luxury transatlantic ocean liner, an original fictional elegantly dressed couple in evening attire leaning thoughtfully beside brass deck railings as burnished sunset clouds reflect across deep cobalt ocean waves, rich honey-gold, deep navy, and warm coral palette, classic theatrical romance photography, no real celebrities, no text, safe for work."
+    },
+    {
+      "video_id": 14,
+      "video_title": "Made for Each Other (1939)",
+      "video_url": "https://youtu.be/peDN9L2_Gbc",
+      "video_duration": "01:32:50",
+      "video_description": "Starring Carole Lombard and James Stewart, this heartfelt romantic drama follows a young lawyer and his spirited bride whose sudden marriage faces skeptical in-laws, financial strain, and difficult trials that test their devotion.",
+      "category_name": "Romance",
+      "image_prompt": "An intimate live-action medium-wide shot of an original fictional young couple in late-1930s tailored wool overcoats standing close together smiling warmly on a snow-dusted brownstone stoop at dusk holding brown paper grocery bags, warm golden doorway light spilling onto gentle falling snowflakes against cool pale-blue twilight, soft winter blue, warm amber, and cream palette, 35mm period romance photography, no real celebrities, no text, safe for work."
+    },
+    {
+      "video_id": 15,
+      "video_title": "His Girl Friday (1940)",
+      "video_url": "https://youtu.be/wEx-z1TYPKU",
+      "video_duration": "01:31:45",
+      "video_description": "Directed by Howard Hawks and starring Cary Grant and Rosalind Russell, this rapid-fire classic romantic comedy follows a determined newspaper editor who uses a sensational headline story to keep his sharp-witted reporter ex-wife from quitting the newsroom.",
+      "category_name": "Romance",
+      "image_prompt": "A lively sunlit live-action medium shot inside a bustling 1940s vintage newsroom filled with mechanical typewriters and stacked broadsheets, an original fictional witty woman in a striped tailored suit jacket and tilted hat trading playful smiles across an oak desk with a charming male editor in a crisp vest and rolled shirtsleeves, warm cream, walnut brown, and brass green-lamp palette, upbeat classic rom-com photography, no real celebrities, no text, safe for work."
+    },
+    {
+      "video_id": 16,
+      "video_title": "The Last Man on Earth (1964)",
+      "video_url": "https://youtu.be/ovXE-vdSAL4",
+      "video_duration": "01:26:46",
+      "video_description": "Colorized vintage sci-fi classic starring Vincent Price, adapted from Richard Matheson's novel. Three years after a global contagion transforms humanity, Dr. Robert Morgan lives in isolation struggling to survive the night and search for answers by day.",
+      "category_name": "Science Fiction",
+      "image_prompt": "A stark quiet live-action wide shot of a completely deserted sunlit modern concrete plaza and wide avenue bordered by shuttered mid-century storefronts under a pale hazy afternoon sky, a single original fictional weary scientist in a rumpled dark tweed jacket standing beside an old parked station wagon carrying a wooden crate of supplies, muted concrete gray, pale sepia sunlight, and desolate rust palette, classic post-apocalyptic sci-fi cinematography, no gore, no monsters shown, no real celebrities, no text, safe for work."
+    },
+    {
+      "video_id": 17,
+      "video_title": "The Phantom Planet (1961)",
+      "video_url": "https://youtu.be/JvudhelWYXQ",
+      "video_duration": "01:22:20",
+      "video_description": "Colorized space-age sci-fi adventure starring Dean Fredericks and Coleen Gray. After an unusual asteroid pulls a space mission off course, an astronaut is miniaturized on a hidden world where he must navigate alien politics and gravitational mysteries.",
+      "category_name": "Science Fiction",
+      "image_prompt": "A retro-futuristic live-action wide shot across a cratered dusty silver-blue asteroid plain illuminated by sharp cold starlight, a lone original fictional astronaut in a vintage metallic silver spacesuit with a clear bubble helmet visor standing in awe before glowing jagged quartz rock formations and a tiny ringed planet in the velvet-black sky, crisp silver, cobalt blue, and obsidian black palette, mid-century sci-fi cinema photography, no weapons, no real celebrities, no text, safe for work."
+    },
+    {
+      "video_id": 18,
+      "video_title": "The Cosmic Man (1959)",
+      "video_url": "https://youtu.be/p1mLRCsSWKM",
+      "video_duration": "01:13:09",
+      "video_description": "Starring John Carradine, Bruce Bennett, and Angela Greene, this 1959 sci-fi mystery begins when a hovering unexplained metallic sphere settles in a California canyon, drawing scientists and officials into a tense effort to understand its visitor.",
+      "category_name": "Science Fiction",
+      "image_prompt": "An enigmatic golden-dusk live-action wide shot inside a rugged rocky Southern California desert canyon, where a colossal smooth matte-white floating spherical alien craft hovers silently several feet above dry sagebrush and sand casting soft cyan ambient glow on distant sandstone boulders while two silhouetted original fictional researchers stand watching from a ridge, warm canyon ochre, sky dusk indigo, and eerie glowing cyan palette, classic 1950s sci-fi film aesthetic, no weapons, no real celebrities, no text, safe for work."
+    },
+    {
+      "video_id": 19,
+      "video_title": "War of the Satellites (1958)",
+      "video_url": "https://youtu.be/WK6HUh7FBUk",
+      "video_duration": "01:05:26",
+      "video_description": "Directed by Roger Corman and starring Dick Miller and Susan Cabot, this space-age sci-fi thriller follows an urgent volunteer crew racing into orbit after a mysterious extraterrestrial force warns humanity to halt its satellite launches.",
+      "category_name": "Science Fiction",
+      "image_prompt": "A crisp retro-modern live-action medium shot inside the gleaming metallic curved cockpit of a 1950s-imagined orbital spacecraft filled with glowing amber analog dials and radar scopes, two focused original fictional astronauts—a man and a woman in sleek dark-slate flight jumpsuits—studying a luminous green glowing radar display while stars gleam outside a small circular viewport, cool brushed steel, radar emerald, and warm amber dial palette, classic space-thriller cinema style, no weapons, no real celebrities, no text, safe for work."
+    },
+    {
+      "video_id": 20,
+      "video_title": "The Crawling Eye (1958)",
+      "video_url": "https://youtu.be/HlMuB1N0OhM",
+      "video_duration": "01:23:31",
+      "video_description": "Also known as The Trollenberg Terror, this British sci-fi thriller stars Forrest Tucker and Janet Munro. When a stationary radioactive cloud settles over an icy Alpine peak, a UN troubleshooter and local scientists investigate mysterious vanishings on the mountain.",
+      "category_name": "Science Fiction",
+      "image_prompt": "A dramatic high-altitude live-action wide shot of a secluded glass-and-stone Alpine mountain observatory cable-car station overlooking jagged snow-covered Swiss peaks in crisp winter twilight, a single strange glowing pale-blue stationary mist cloud clinging eerily halfway up a rocky ridge while warm yellow tungsten lights shine from the observatory terrace, icy white snow, glacier teal, deep Alpine blue, and warm tungsten yellow palette, vintage sci-fi mystery photography, no gore, no monsters shown, no real celebrities, no text, safe for work."
+    }
+  ]
+}
